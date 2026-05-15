@@ -1,0 +1,18 @@
+# Generated certs and keys — never commit
+approach-a-mtls/certs/
+approach-b-envelope/keys/
+
+# Partial transfers
+.partial_*
+
+# Test binary files
+*.bin
+test_100mb.bin
+test_4gb.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
